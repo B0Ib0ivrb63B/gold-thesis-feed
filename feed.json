@@ -1,0 +1,12 @@
+{
+  "updated": "2026-12-03",
+  "generated_by": "Perplexity scheduled task - Gold Thesis Tracker research feed",
+  "cb_tons": {"value": 107, "period": "2026-Q3", "source": "WGC Gold Demand Trends Q3 2026: 321 t total estimated central bank demand / 3 months", "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks"},
+  "cb_reported_t": {"value": 40, "period": "2026-10", "source": "WGC monthly central bank statistics via Kitco (reported net purchases, October)", "url": "https://www.kitco.com/news/article/2026-12-03/central-banks-buy-net-40t-gold-october-led-china-and-poland-russia-and"},
+  "china_added": {"value": 1, "period": "2026-10", "source": "PBoC/SAFE via Bloomberg: +830k oz (~25.8 t), 24th straight month", "url": "https://www.bloomberg.com/news/articles/2026-11-07/china-extends-gold-buying-streak-to-two-years-as-prices-drop"},
+  "china_tonnes": {"value": 25.8, "period": "2026-10", "source": "PBoC/SAFE via Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-11-07/china-extends-gold-buying-streak-to-two-years-as-prices-drop"},
+  "etf_flow_t": {"value": -34, "period": "2026-11 (provisional, Nov 1-27)", "source": "WGC weekly data: holdings 4,240.7 t on Nov 27 vs ~4,275 t record at end-Oct; monthly report due early Dec", "url": "https://www.informistmedia.com/CommodityWire/65715/gold-investments-Global-gold-ETFs-see-net-outflows-of-1-02-billion-in-week-to-Friday-says-WGC"},
+  "gs_eoy2026": {"value": 4150, "period": "set 2026-11 (cut from 4,650)", "source": "Goldman Sachs via Globe and Mail", "url": "https://www.theglobeandmail.com/investing/markets/stocks/GS/pressreleases/8703285/goldman-sachs-lowers-its-price-target-on-gold/"},
+  "gs_eoy2027": {"value": 4650, "period": "set 2026-11-16 (cut from 4,800)", "source": "Goldman Sachs via Reuters/Fidelity", "url": "https://www.fidelity.com/news/article/default/202611161600RTRSNEWSCOMBINED_L3N46X1J2_1"},
+  "gs_eoy2028": {"value": 5600, "period": "set 2026-11-16", "source": "Goldman Sachs 2027 outlook", "url": "https://media.gcsa.com/en-US/news-3731311"}
+}
